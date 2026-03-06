@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+<div class="main-header">
+    Quiz de Ciências Gerais
+</div>
+<footer>
+  <p>Quiz evilyn &copy; 2026 </p>
+  <p>Pergunta 7 de 7</p>
+  <p>
+    <a href="#">Política de Privacidade</a> |
+    <a href="#">Termos de Uso</a>
+  </p>
+</footer>
+<div class="container">
+    <div class="pergunta">Pergunta 7: Qual destes planetas é conhecido como o “Planeta Vermelho”?</div>
+    <div class="respostas">
+        <button onclick="responder(0)">Vênus</button>
+        <button onclick="responder(1)">Marte</button>
+        <button onclick="responder(2)">Júpiter</button>
+        <button onclick="responder(3)">Saturno</button>
+    </div>
+</div>
+<script>
+function responder(resposta) {
+
+    if (resposta == 1) {
+        alert("Resposta certa!");
+    } else {
+        alert("Resposta errada!");
+    }
+
+    window.location.href = "quiz.html";
+}
+</script>
+</body>
+</html>

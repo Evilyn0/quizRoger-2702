@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     <Script>
+function funcao(num){
+if (num==2){
+    alert("resposta certa")
+
+}else
+alert("resposta errada")
+
+}
+</Script>
+    <div class="main-header">
+    Quiz de Ciências Gerais
+</div>
+<footer>
+  <p>Quiz evilyn &copy; 2026 </p>
+  <p>Pergunta 1 de 10</p>
+  <p>
+    <a href="#">Política de Privacidade</a> |
+    <a href="#">Termos de Uso</a>
+  </p>
+</footer>
+<div class="container">
+    <div class="pergunta">Pergunta 4: Qual é a principal fonte de energia para a fotossíntese nas plantas?</div>
+    <div class="respostas">
+        <button onclick="responder(0)">Água</button>
+        <button onclick="responder(1)">Gás carbônico</button>
+        <button onclick="responder(2)">Luz solar</button>
+        <button onclick="responder(3)">Solo</button>
+    </div>
+</div>
+<script>
+function responder(resposta){
+
+    if(resposta == 2){
+        alert("Resposta correta!");
+    }else{
+        alert("Resposta errada!");
+    }
+
+    localStorage.setItem("resposta4", resposta);
+
+    window.location.href = "pergunta5.html";
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+     <Script>
+function funcao(num){
+if (num==2){
+    alert("resposta certa")
+
+}else
+alert("resposta errada")
+
+}
+</Script>
+    <div class="main-header">
+    Quiz de Ciências Gerais
+</div>
+<footer>
+  <p>Quiz evilyn &copy; 2026 </p>
+  <p>Pergunta 1 de 10</p>
+  <p>
+    <a href="#">Política de Privacidade</a> |
+    <a href="#">Termos de Uso</a>
+  </p>
+</footer>
+<div class="container">
+    <div class="pergunta">Pergunta 2: Qual é o planeta mais próximo do Sol?</div>
+    <div class="respostas">
+        <button onclick="responder(0)">Marte</button>
+        <button onclick="responder(1)">Vênus</button>
+        <button onclick="responder(2)">Mercúrio</button>
+        <button onclick="responder(3)">Terra</button>
+    </div>
+</div>
+<script>
+function responder(resposta){
+
+    if(resposta == 2){
+        alert("Resposta correta!");
+    }else{
+        alert("Resposta errada!");
+    }
+
+    localStorage.setItem("resposta2", resposta);
+
+    window.location.href = "pergunta3.html";
+}
+</script>
+</body>
+</html>

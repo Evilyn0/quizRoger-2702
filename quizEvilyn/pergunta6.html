@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Quiz</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="main-header">
+    Quiz de Ciências Gerais
+</div>
+<footer>
+  <p>Quiz evilyn &copy; 2026 </p>
+  <p>Pergunta 6 de 7</p>
+  <p>
+    <a href="#">Política de Privacidade</a> |
+    <a href="#">Termos de Uso</a>
+  </p>
+</footer>
+<div class="container">
+    <div class="pergunta">Pergunta 6: Qual a velocidade da luz no vácuo?</div>
+    <div class="respostas">
+        <button onclick="responder(0)">300.000 km/s</button>
+        <button onclick="responder(1)">150.000 km/s</button>
+        <button onclick="responder(2)">30.000 km/s</button>
+        <button onclick="responder(3)">3.000 km/s</button>
+    </div>
+</div>
+<script>
+function responder(resposta) {
+
+    if (resposta == 0) {
+        alert("Resposta certa!");
+    } else {
+        alert("Resposta errada!");
+    }
+
+    window.location.href = "pergunta7.html";
+}
+</script>
+</body>
+</html>
